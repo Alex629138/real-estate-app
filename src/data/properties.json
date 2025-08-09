@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "title": "Modern Downtown Apartment",
+    "price": 350000,
+    "address": "123 Main St, Cityville",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1200,
+    "image": "https://mr1.homeflow-assets.co.uk/files/photo/image/33973/8149/768x_/111_86244e27ce434016a5ae5920bf4285fd.jpg",
+    "description": "Beautiful modern apartment in the heart of downtown with great amenities.",
+    "type": "apartment",
+    "yearBuilt": 2018,
+    "features": ["Parking", "Gym", "Pool", "Laundry"]
+  },
+  {
+    "id": "2",
+    "title": "Suburban Family Home",
+    "price": 475000,
+    "address": "456 Oak Ave, Suburbia",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 2200,
+    "image": "https://d2n9w6lko908qu.cloudfront.net/uploads/listings/2025/05/38559e13478193e_t_w_800_h_600.JPG",
+    "description": "Spacious family home with large backyard and excellent school district.",
+    "type": "house",
+    "yearBuilt": 2012,
+    "features": ["Garage", "Backyard", "Fireplace"]
+  },
+  {
+    "id": "3",
+    "title": "Luxury Waterfront Condo",
+    "price": 650000,
+    "address": "789 Beach Blvd, Coastville",
+    "bedrooms": 3,
+    "bathrooms": 2.5,
+    "area": 1800,
+    "image": "https://www.remax.co.za/_next/image?url=https%3A%2F%2Fcdn.remax.co.za%2Flistings%2F4358810%2Foriginal%2Fc1f7fb11-df68-6a4f-8df5-8097b6ec9d0f.jpg&w=640&q=75",
+    "description": "Stunning waterfront views with premium finishes throughout.",
+    "type": "condo",
+    "yearBuilt": 2020,
+    "features": ["Water View", "Balcony", "Concierge"]
+  }
+]
