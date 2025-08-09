@@ -1,20 +1,25 @@
-import { Mail, MapPin, PhoneOutgoing } from "lucide-react";
+import { Mail, MapPin, PhoneOutgoing, Store, BookOpenText, ChartLine, Gavel, Camera} from "lucide-react";
 
 const services = [
   {
-    "title": "Property buying and selling assistance"
+    "title": "Property buying and selling assistance",
+    "icon": "Store"
   },
   {
-    "title": "Rental property management"
+    "title": "Rental property management",
+    "icon": "BookOpenText"
   },
   {
-    "title": "Market analysis and pricing strategy"
+    "title": "Market analysis and pricing strategy",
+    "icon": "ChartLine"
   },
   {
-    "title": "Legal and financial guidance"
+    "title": "Legal and financial guidance",
+    "icon": "Gavel"
   },
   {
-    "title": "Home staging and photography"
+    "title": "Home staging and photography",
+    "icon": "Camera"
   },
 ];
 
